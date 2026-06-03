@@ -1,0 +1,573 @@
+{
+  "categories": [
+    {
+      "id": "basics",
+      "title": "Basics",
+      "slug": "basics",
+      "subcategories": [
+        {
+          "id": "fundamentals",
+          "title": "Fundamentals",
+          "slug": "fundamentals",
+          "topics": [
+            {
+              "id": "intro-android",
+              "title": "Introduction to Android",
+              "slug": "intro-android",
+              "description": "What is Android and why learn it?",
+              "headings": [
+                {
+                  "id": "what-is-android",
+                  "title": "What is Android?",
+                  "level": "h2"
+                },
+                {
+                  "id": "android-history",
+                  "title": "A Brief History",
+                  "level": "h2"
+                },
+                {
+                  "id": "android-versions",
+                  "title": "Android Versions",
+                  "level": "h3"
+                },
+                {
+                  "id": "why-android",
+                  "title": "Why Learn Android?",
+                  "level": "h2"
+                },
+                {
+                  "id": "android-architecture",
+                  "title": "Android Architecture",
+                  "level": "h2"
+                },
+                {
+                  "id": "mcq-intro",
+                  "title": "Practice Quiz",
+                  "level": "h2"
+                }
+              ],
+              "sections": [
+                {
+                  "id": "what-is-android",
+                  "title": "What is Android?",
+                  "type": "definition",
+                  "content": "Android is an open-source mobile operating system developed by Google, based on the Linux kernel. It is designed primarily for touchscreen devices such as smartphones and tablets. Android powers over 3 billion active devices worldwide, making it the most widely used mobile OS on the planet.\n\nIn simple terms: Android is the software brain inside most smartphones. Just like Windows runs on a PC, Android runs on your phone \u2014 it controls the screen, buttons, apps, notifications, and everything else you see and interact with."
+                },
+                {
+                  "id": "android-history",
+                  "title": "A Brief History",
+                  "type": "paragraph",
+                  "content": "Android was originally developed by Android Inc., a startup founded in 2003. Google acquired the company in 2005 and released the first public version of Android 1.0 in September 2008 alongside the HTC Dream, the first commercial Android smartphone.\n\nSince then, Android has grown from a simple mobile OS into a full platform powering phones, tablets, smart TVs, wearables, cars, and IoT devices. Each major release was named after a dessert (Cupcake, Donut, Eclair, Froyo\u2026) until Android 10, when Google switched to numbered releases."
+                },
+                {
+                  "id": "android-versions",
+                  "title": "Android Versions at a Glance",
+                  "type": "example",
+                  "content": "Here are the most important Android versions you should know:\n\n\u2022 Android 5.0 Lollipop (2014) \u2014 Introduced Material Design, giving Android a consistent, beautiful visual language.\n\n\u2022 Android 8.0 Oreo (2017) \u2014 Added notification channels, background app limits, and picture-in-picture mode.\n\n\u2022 Android 10 (2019) \u2014 Introduced system-wide dark mode and gesture navigation. Dropped dessert names.\n\n\u2022 Android 12 (2021) \u2014 Launched Material You \u2014 a personalization system where your wallpaper colors flow into the UI.\n\n\u2022 Android 15 (2024) \u2014 Current release. Brings adaptive refresh rate improvements, better multitasking, and enhanced privacy controls."
+                },
+                {
+                  "id": "why-android",
+                  "title": "Why Learn Android Development?",
+                  "type": "paragraph",
+                  "content": "Android development is one of the most in-demand skills in the tech industry. Here's why it's worth learning:\n\n\u2022 Massive reach \u2014 Your apps can run on over 3 billion devices across 190+ countries.\n\n\u2022 Strong job market \u2014 Android developers are among the highest-paid mobile engineers worldwide.\n\n\u2022 Open ecosystem \u2014 The Google Play Store has over 3 million apps. You can publish your own without needing expensive hardware or approval fees.\n\n\u2022 Modern tooling \u2014 Android Studio, Kotlin, and Jetpack Compose make development faster and more enjoyable than ever before.\n\n\u2022 Versatile \u2014 Skills transfer to wear OS, Android TV, Android Auto, and even Chrome OS apps."
+                },
+                {
+                  "id": "android-architecture",
+                  "title": "Android Architecture",
+                  "type": "example",
+                  "content": "Android is built in layers, each building on top of the one below:\n\n```\nApp Layer\n    Your app lives here. It uses APIs provided by the framework.\n\nApplication Framework\n    Activity Manager, Window Manager, Content Providers, View System, Notification Manager.\n\nAndroid Runtime (ART)\n    Each app runs in its own virtual machine (ART) for security and stability.\n\nHardware Abstraction Layer (HAL)\n    Bridges the gap between Android framework and physical hardware drivers.\n\nLinux Kernel\n    The foundation \u2014 handles memory management, security, drivers, and processes.\n```\n\nYou as an app developer primarily interact with the Application Framework layer \u2014 calling Android APIs to access camera, GPS, storage, etc."
+                },
+                {
+                  "id": "mcq-intro",
+                  "title": "Practice Quiz",
+                  "type": "mcq",
+                  "content": "{\"question\": \"Which company originally developed Android before Google acquired it?\", \"options\": [\"Samsung\", \"Android Inc.\", \"HTC\", \"Qualcomm\"], \"correctIndex\": 1, \"explanation\": \"Android was created by Android Inc., a startup founded in 2003 by Andy Rubin and others. Google acquired the company in July 2005 and continued development, releasing Android 1.0 in 2008.\"}"
+                }
+              ],
+              "relatedLinks": [
+                {
+                  "title": "Android Developer Site",
+                  "url": "https://developer.android.com"
+                },
+                {
+                  "title": "Android Wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Android_(operating_system)"
+                }
+              ]
+            },
+            {
+              "id": "setup-environment",
+              "title": "Setting Up Your Environment",
+              "slug": "setup-environment",
+              "description": "Install Android Studio and create your first project",
+              "headings": [
+                {
+                  "id": "install-android-studio",
+                  "title": "Installing Android Studio",
+                  "level": "h2"
+                },
+                {
+                  "id": "create-project",
+                  "title": "Creating Your First Project",
+                  "level": "h2"
+                },
+                {
+                  "id": "project-structure",
+                  "title": "Project Structure",
+                  "level": "h3"
+                },
+                {
+                  "id": "run-emulator",
+                  "title": "Running the Emulator",
+                  "level": "h2"
+                },
+                {
+                  "id": "gradle-basics",
+                  "title": "Gradle Basics",
+                  "level": "h2"
+                },
+                {
+                  "id": "mcq-setup",
+                  "title": "Quiz",
+                  "level": "h2"
+                }
+              ],
+              "sections": [
+                {
+                  "id": "install-android-studio",
+                  "title": "Installing Android Studio",
+                  "type": "definition",
+                  "content": "Android Studio is the official IDE (Integrated Development Environment) for Android development, built on top of IntelliJ IDEA. It includes everything you need: code editor, emulator, debugger, profiler, and deployment tools \u2014 all in one application.\n\nTo install: Visit https://developer.android.com/studio, download the installer for your OS (Windows/macOS/Linux), and follow the setup wizard. The wizard will also install the Android SDK automatically."
+                },
+                {
+                  "id": "create-project",
+                  "title": "Creating Your First Project",
+                  "type": "example",
+                  "content": "Step-by-step guide to create a new Android project:\n\n1. Open Android Studio \u2192 Click \"New Project\"\n2. Select \"Empty Activity\" template (uses Jetpack Compose)\n3. Fill in the project details:\n   - Name: My First App\n   - Package name: com.example.myfirstapp\n   - Save location: Choose a folder\n   - Language: Kotlin\n   - Minimum SDK: API 24 (Android 7.0) \u2014 covers 97%+ of devices\n4. Click Finish and wait for Gradle sync\n\nAfter sync completes, you'll see the project ready to run!"
+                },
+                {
+                  "id": "project-structure",
+                  "title": "Understanding the Project Structure",
+                  "type": "code",
+                  "content": "```text\nMyFirstApp/\n\u251c\u2500\u2500 app/\n\u2502   \u251c\u2500\u2500 src/\n\u2502   \u2502   \u251c\u2500\u2500 main/\n\u2502   \u2502   \u2502   \u251c\u2500\u2500 java/com/example/myfirstapp/\n\u2502   \u2502   \u2502   \u2502   \u2514\u2500\u2500 MainActivity.kt      \u2190 Your main screen\n\u2502   \u2502   \u2502   \u251c\u2500\u2500 res/\n\u2502   \u2502   \u2502   \u2502   \u251c\u2500\u2500 layout/              \u2190 XML layouts (if not using Compose)\n\u2502   \u2502   \u2502   \u2502   \u251c\u2500\u2500 values/\n\u2502   \u2502   \u2502   \u2502   \u2502   \u251c\u2500\u2500 strings.xml      \u2190 Text strings\n\u2502   \u2502   \u2502   \u2502   \u2502   \u2514\u2500\u2500 themes.xml       \u2190 App theme/colors\n\u2502   \u2502   \u2502   \u2502   \u2514\u2500\u2500 drawable/            \u2190 Images and icons\n\u2502   \u2502   \u2502   \u2514\u2500\u2500 AndroidManifest.xml      \u2190 App configuration\n\u2502   \u2502   \u2514\u2500\u2500 test/                        \u2190 Unit tests\n\u2502   \u2514\u2500\u2500 build.gradle                     \u2190 App dependencies\n\u251c\u2500\u2500 gradle/\n\u2514\u2500\u2500 build.gradle                         \u2190 Project-level build config\n```"
+                },
+                {
+                  "id": "run-emulator",
+                  "title": "Running the Emulator",
+                  "type": "paragraph",
+                  "content": "The Android Emulator lets you test your app on a virtual device without needing a physical phone.\n\nTo set up an emulator:\n1. Go to Tools \u2192 Device Manager in Android Studio\n2. Click \"Create Device\"\n3. Pick a phone model (e.g., Pixel 8)\n4. Select a system image \u2014 choose a recent Android version (API 34+)\n5. Click Finish\n\nThen press the \u25b6 Run button (or Shift+F10) to build and launch your app on the emulator. The first launch takes about 30-60 seconds while the emulator boots."
+                },
+                {
+                  "id": "gradle-basics",
+                  "title": "Understanding Gradle",
+                  "type": "code",
+                  "content": "```kotlin\n// app/build.gradle.kts \u2014 Your app's build configuration\nplugins {\n    id(\"com.android.application\")\n    id(\"org.jetbrains.kotlin.android\")\n}\n\nandroid {\n    namespace = \"com.example.myfirstapp\"\n    compileSdk = 35          // SDK version to compile against\n\n    defaultConfig {\n        applicationId = \"com.example.myfirstapp\"\n        minSdk = 24          // Lowest Android version supported\n        targetSdk = 35       // Latest SDK your app targets\n        versionCode = 1\n        versionName = \"1.0\"\n    }\n}\n\ndependencies {\n    implementation(\"androidx.core:core-ktx:1.13.0\")\n    implementation(\"androidx.compose.ui:ui:1.7.0\")\n    implementation(\"androidx.compose.material3:material3:1.3.0\")\n}"
+                },
+                {
+                  "id": "mcq-setup",
+                  "title": "Quiz: Setup",
+                  "type": "mcq",
+                  "content": "{\"question\": \"What is the minimum SDK you should target to cover approximately 97% of active Android devices?\", \"options\": [\"API 16 (Android 4.1)\", \"API 21 (Android 5.0)\", \"API 24 (Android 7.0)\", \"API 33 (Android 13)\"], \"correctIndex\": 2, \"explanation\": \"API 24 (Android 7.0, Nougat) released in 2016 covers approximately 97% or more of active Android devices as of 2024. This is the sweet spot between modern APIs and broad compatibility.\"}"
+                }
+              ],
+              "relatedLinks": [
+                {
+                  "title": "Download Android Studio",
+                  "url": "https://developer.android.com/studio"
+                },
+                {
+                  "title": "SDK Platforms",
+                  "url": "https://developer.android.com/about/versions"
+                }
+              ]
+            },
+            {
+              "id": "kotlin-basics",
+              "title": "Kotlin Basics",
+              "slug": "kotlin-basics",
+              "description": "Learn the Kotlin programming language for Android",
+              "headings": [
+                {
+                  "id": "why-kotlin",
+                  "title": "Why Kotlin?",
+                  "level": "h2"
+                },
+                {
+                  "id": "variables",
+                  "title": "Variables & Data Types",
+                  "level": "h2"
+                },
+                {
+                  "id": "functions",
+                  "title": "Functions",
+                  "level": "h2"
+                },
+                {
+                  "id": "control-flow",
+                  "title": "Control Flow",
+                  "level": "h2"
+                },
+                {
+                  "id": "null-safety",
+                  "title": "Null Safety",
+                  "level": "h2"
+                },
+                {
+                  "id": "null-safety-flow",
+                  "title": "Null Safety Decision Flow",
+                  "level": "h3"
+                },
+                {
+                  "id": "mcq-kotlin",
+                  "title": "Quiz",
+                  "level": "h2"
+                }
+              ],
+              "sections": [
+                {
+                  "id": "why-kotlin",
+                  "title": "Why Kotlin?",
+                  "type": "definition",
+                  "content": "Kotlin is the official programming language for Android development, endorsed by Google in 2017. It runs on the JVM and is fully interoperable with Java, meaning you can use Java libraries and call Java code from Kotlin.\n\nKotlin advantages over Java:\n\u2022 Concise \u2014 Kotlin code is typically 40% shorter than equivalent Java\n\u2022 Null safe \u2014 Eliminates NullPointerExceptions at compile time\n\u2022 Expressive \u2014 Extension functions, data classes, lambdas, coroutines\n\u2022 Modern \u2014 First-class support for functional and object-oriented programming"
+                },
+                {
+                  "id": "variables",
+                  "title": "Variables & Data Types",
+                  "type": "code",
+                  "content": "```kotlin\n// val = immutable (like final in Java) \u2014 cannot be reassigned\nval name: String = \"Android\"   // explicit type\nval version = 15               // type inferred as Int\n\n// var = mutable \u2014 can be reassigned\nvar counter: Int = 0\ncounter = 1  // OK\n// version = 16  // ERROR: val cannot be reassigned\n\n// Basic data types\nval age: Int = 25\nval price: Double = 9.99\nval isActive: Boolean = true\nval initial: Char = 'A'\nval greeting: String = \"Hello, Kotlin!\"\n\n// String templates (no more string concatenation!)\nval firstName = \"Alice\"\nval lastName = \"Smith\"\nprintln(\"Name: $firstName $lastName\")\nprintln(\"Sum: ${2 + 3}\")"
+                },
+                {
+                  "id": "functions",
+                  "title": "Functions in Kotlin",
+                  "type": "code",
+                  "content": "```kotlin\n// Basic function\nfun greet(name: String): String {\n    return \"Hello, $name!\"\n}\n\n// Single-expression function (no curly braces needed)\nfun square(n: Int): Int = n * n\n\n// Default parameters\nfun buildMessage(text: String, prefix: String = \"[INFO]\") = \"$prefix $text\"\nbuildMessage(\"App started\")          // [INFO] App started\nbuildMessage(\"Error!\", \"[ERROR]\")    // [ERROR] Error!\n\n// Extension function \u2014 add a method to any existing class\nfun String.toTitleCase(): String {\n    return split(\" \").joinToString(\" \") { it.capitalize() }\n}\n\"hello world\".toTitleCase()  // \u2192 \"Hello World\"\n\n// Lambda / higher-order functions\nval numbers = listOf(1, 2, 3, 4, 5)\nval evens = numbers.filter { it % 2 == 0 }  // [2, 4]\nval doubled = numbers.map { it * 2 }         // [2, 4, 6, 8, 10]"
+                },
+                {
+                  "id": "control-flow",
+                  "title": "Control Flow",
+                  "type": "code",
+                  "content": "```kotlin\n// if-else as expression\nval score = 85\nval grade = if (score >= 90) \"A\" else if (score >= 80) \"B\" else \"C\"\nprintln(grade)  // B\n\n// when (Kotlin's switch \u2014 much more powerful)\nval day = 3\nval dayName = when (day) {\n    1 -> \"Monday\"\n    2 -> \"Tuesday\"\n    3 -> \"Wednesday\"\n    6, 7 -> \"Weekend!\"\n    else -> \"Unknown\"\n}\n\n// for loops\nfor (i in 1..5) println(i)          // 1 2 3 4 5\nfor (i in 5 downTo 1) println(i)   // 5 4 3 2 1\nfor (i in 0 until 5 step 2) println(i)  // 0 2 4\n\n// while loop\nvar count = 0\nwhile (count < 3) {\n    println(\"Count: $count\")\n    count++\n}"
+                },
+                {
+                  "id": "null-safety",
+                  "title": "Null Safety \u2014 Kotlin's Superpower",
+                  "type": "example",
+                  "content": "In Java, you often get NullPointerException (NPE) at runtime \u2014 the dreaded crash. Kotlin eliminates this by distinguishing nullable and non-nullable types at compile time.\n\n```kotlin\n// Non-nullable (default) \u2014 compiler guarantees this is never null\nvar name: String = \"Alice\"\n// name = null  // \u274c Compile error!\n\n// Nullable \u2014 explicitly declared with ?\nvar nickname: String? = null\nnickname = \"Ali\"  // OK\n\n// Safe call operator ?.\nval length = nickname?.length   // Returns null if nickname is null (no crash!)\n\n// Elvis operator ?: \u2014 provide a default when null\nval displayName = nickname ?: \"Guest\"\n\n// Non-null assertion !! \u2014 use with caution (can crash!)\nval len = nickname!!.length  // Throws NPE if null\n\n// let block \u2014 only runs if not null\nnickname?.let { nick ->\n    println(\"Hello, $nick!\")  // Only prints if nickname != null\n}\n```"
+                },
+                {
+                  "id": "null-safety-flow",
+                  "title": "Kotlin Null Safety Decision Flow",
+                  "type": "flowchart",
+                  "content": "{\"title\": \"Kotlin Null Safety \\u2014 Which Operator to Use?\", \"description\": \"Decision guide for handling nullable values in Kotlin\", \"layout\": \"vertical\", \"nodes\": [{\"id\": \"start\", \"label\": \"You have a nullable value\", \"sublabel\": \"val x: String? = \\u2026\", \"type\": \"start\"}, {\"id\": \"q1\", \"label\": \"Can it ever be null?\", \"sublabel\": \"Think about your data source\", \"type\": \"decision\"}, {\"id\": \"nonnull\", \"label\": \"Use non-nullable type\", \"sublabel\": \"val x: String = \\u2026  \\u2713\", \"type\": \"highlight\"}, {\"id\": \"q2\", \"label\": \"Want to skip action if null?\", \"sublabel\": \"\", \"type\": \"decision\"}, {\"id\": \"safecall\", \"label\": \"Use Safe Call: x?.method()\", \"sublabel\": \"Returns null if x is null\", \"type\": \"highlight\"}, {\"id\": \"q3\", \"label\": \"Need a fallback value?\", \"sublabel\": \"\", \"type\": \"decision\"}, {\"id\": \"elvis\", \"label\": \"Use Elvis: x ?: default\", \"sublabel\": \"Returns default if x is null\", \"type\": \"highlight\"}, {\"id\": \"letblock\", \"label\": \"Use let block: x?.let { \\u2026 }\", \"sublabel\": \"Run code only when not null\", \"type\": \"process\"}, {\"id\": \"end\", \"label\": \"No NPE \\u2014 safe code!\", \"sublabel\": \"Kotlin compiler guaranteed\", \"type\": \"end\"}], \"edges\": [{\"from\": \"start\", \"to\": \"q1\", \"label\": \"\"}, {\"from\": \"q1\", \"to\": \"nonnull\", \"label\": \"No \\u2192 never null\"}, {\"from\": \"q1\", \"to\": \"q2\", \"label\": \"Yes \\u2192 can be null\"}, {\"from\": \"q2\", \"to\": \"safecall\", \"label\": \"Yes\"}, {\"from\": \"q2\", \"to\": \"q3\", \"label\": \"No\"}, {\"from\": \"q3\", \"to\": \"elvis\", \"label\": \"Yes \\u2192 need default\"}, {\"from\": \"q3\", \"to\": \"letblock\", \"label\": \"No \\u2192 run block\"}, {\"from\": \"safecall\", \"to\": \"end\", \"label\": \"\", \"style\": \"dashed\"}, {\"from\": \"elvis\", \"to\": \"end\", \"label\": \"\", \"style\": \"dashed\"}, {\"from\": \"letblock\", \"to\": \"end\", \"label\": \"\", \"style\": \"dashed\"}, {\"from\": \"nonnull\", \"to\": \"end\", \"label\": \"\", \"style\": \"dashed\"}]}"
+                },
+                {
+                  "id": "mcq-kotlin",
+                  "title": "Quiz: Kotlin",
+                  "type": "mcq",
+                  "content": "{\"question\": \"What keyword in Kotlin declares an immutable variable that cannot be reassigned?\", \"options\": [\"var\", \"let\", \"val\", \"const\"], \"correctIndex\": 2, \"explanation\": \"val declares a read-only variable in Kotlin (similar to final in Java). Once assigned, you cannot reassign it. Use var when you need a mutable variable that can change. Note: val does not mean the object itself is immutable \u2014 a val List can still have items added if it's a MutableList.\"}"
+                }
+              ],
+              "relatedLinks": [
+                {
+                  "title": "Kotlin Official Docs",
+                  "url": "https://kotlinlang.org/docs/home.html"
+                },
+                {
+                  "title": "Kotlin Playground",
+                  "url": "https://play.kotlinlang.org"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "core-concepts",
+          "title": "Core Concepts",
+          "slug": "core-concepts",
+          "topics": [
+            {
+              "id": "activities",
+              "title": "Activities & Lifecycle",
+              "slug": "activities",
+              "description": "The fundamental building block of Android UI",
+              "headings": [
+                {
+                  "id": "what-is-activity",
+                  "title": "What is an Activity?",
+                  "level": "h2"
+                },
+                {
+                  "id": "activity-lifecycle",
+                  "title": "Activity Lifecycle",
+                  "level": "h2"
+                },
+                {
+                  "id": "lifecycle-methods",
+                  "title": "Lifecycle Callbacks",
+                  "level": "h3"
+                },
+                {
+                  "id": "lifecycle-flow",
+                  "title": "Lifecycle Flow Diagram",
+                  "level": "h2"
+                },
+                {
+                  "id": "lifecycle-states-map",
+                  "title": "Callbacks vs. Best Practices",
+                  "level": "h3"
+                },
+                {
+                  "id": "activity-example",
+                  "title": "Code Example",
+                  "level": "h2"
+                },
+                {
+                  "id": "mcq-activity",
+                  "title": "Quiz",
+                  "level": "h2"
+                }
+              ],
+              "sections": [
+                {
+                  "id": "what-is-activity",
+                  "title": "What is an Activity?",
+                  "type": "definition",
+                  "content": "An Activity is a single screen in an Android app with a user interface. It represents one focused thing the user can do \u2014 like viewing a list, filling a form, or watching a video.\n\nIn simple terms: An Activity is like a webpage in a browser. Each screen you see in an app (home screen, profile screen, settings screen) is a separate Activity. Activities are the windows through which users interact with your app."
+                },
+                {
+                  "id": "activity-lifecycle",
+                  "title": "The Activity Lifecycle",
+                  "type": "paragraph",
+                  "content": "Every Activity goes through a series of states as the user navigates through the app. Android calls specific methods on your Activity when it changes state \u2014 these are called lifecycle callbacks.\n\nUnderstanding the lifecycle is critical for:\n\u2022 Saving user data before the app goes to background\n\u2022 Releasing resources (camera, network) when not needed\n\u2022 Restoring UI state when user returns to the app\n\u2022 Preventing memory leaks\n\nThe states in order: Created \u2192 Started \u2192 Resumed \u2192 Paused \u2192 Stopped \u2192 Destroyed"
+                },
+                {
+                  "id": "lifecycle-methods",
+                  "title": "Lifecycle Callbacks Explained",
+                  "type": "example",
+                  "content": "Each callback is called at a specific moment:\n\n\u2022 onCreate() \u2014 Called ONCE when Activity is first created. Initialize your UI and variables here.\n\n\u2022 onStart() \u2014 Activity becomes visible to the user (but not interactive yet).\n\n\u2022 onResume() \u2014 Activity is in the foreground and the user can interact. Start animations, camera, sensors here.\n\n\u2022 onPause() \u2014 Another activity is coming to the foreground. Save data, stop animations. You may be killed after this!\n\n\u2022 onStop() \u2014 Activity is no longer visible. Release heavy resources.\n\n\u2022 onDestroy() \u2014 Activity is being destroyed. Final cleanup."
+                },
+                {
+                  "id": "lifecycle-flow",
+                  "title": "Activity Lifecycle Flow",
+                  "type": "flowchart",
+                  "content": "{\"title\": \"Android Activity Lifecycle\", \"description\": \"Step-by-step state transitions as the user navigates your app\", \"layout\": \"vertical\", \"nodes\": [{\"id\": \"launched\", \"label\": \"App Launched\", \"sublabel\": \"User taps app icon\", \"type\": \"start\"}, {\"id\": \"onCreate\", \"label\": \"onCreate()\", \"sublabel\": \"Initialize UI, set layout, restore state\", \"type\": \"highlight\"}, {\"id\": \"onStart\", \"label\": \"onStart()\", \"sublabel\": \"Activity becomes visible to user\", \"type\": \"process\"}, {\"id\": \"onResume\", \"label\": \"onResume()\", \"sublabel\": \"App is in foreground \\u2014 user can interact\", \"type\": \"highlight\"}, {\"id\": \"running\", \"label\": \"Running\", \"sublabel\": \"User is actively using the app\", \"type\": \"process\"}, {\"id\": \"onPause\", \"label\": \"onPause()\", \"sublabel\": \"Save critical data \\u2014 may be killed after this!\", \"type\": \"decision\", \"color\": \"#f59e0b\"}, {\"id\": \"onStop\", \"label\": \"onStop()\", \"sublabel\": \"Activity is no longer visible\", \"type\": \"process\"}, {\"id\": \"onDestroy\", \"label\": \"onDestroy()\", \"sublabel\": \"Activity is destroyed \\u2014 final cleanup\", \"type\": \"end\"}], \"edges\": [{\"from\": \"launched\", \"to\": \"onCreate\", \"label\": \"first launch\"}, {\"from\": \"onCreate\", \"to\": \"onStart\", \"label\": \"\"}, {\"from\": \"onStart\", \"to\": \"onResume\", \"label\": \"\"}, {\"from\": \"onResume\", \"to\": \"running\", \"label\": \"\"}, {\"from\": \"running\", \"to\": \"onPause\", \"label\": \"another app / home pressed\"}, {\"from\": \"onPause\", \"to\": \"onStop\", \"label\": \"not visible\"}, {\"from\": \"onStop\", \"to\": \"onDestroy\", \"label\": \"back pressed or system kills\"}]}"
+                },
+                {
+                  "id": "lifecycle-states-map",
+                  "title": "Lifecycle States vs. Callbacks",
+                  "type": "flowchart",
+                  "content": "{\"title\": \"Callbacks vs. Best Practices\", \"description\": \"What to do in each lifecycle callback\", \"layout\": \"columns\", \"columnLabels\": [\"Callback\", \"Activity State\", \"Do Here\"], \"columns\": [{\"nodes\": [{\"id\": \"cb1\", \"label\": \"onCreate()\", \"type\": \"highlight\"}, {\"id\": \"cb2\", \"label\": \"onResume()\", \"type\": \"highlight\"}, {\"id\": \"cb3\", \"label\": \"onPause()\", \"type\": \"decision\", \"color\": \"#f59e0b\"}, {\"id\": \"cb4\", \"label\": \"onStop()\", \"type\": \"process\"}, {\"id\": \"cb5\", \"label\": \"onDestroy()\", \"type\": \"end\"}]}, {\"nodes\": [{\"id\": \"st1\", \"label\": \"Created\", \"sublabel\": \"Not visible yet\", \"type\": \"process\"}, {\"id\": \"st2\", \"label\": \"Resumed\", \"sublabel\": \"Foreground / active\", \"type\": \"highlight\"}, {\"id\": \"st3\", \"label\": \"Paused\", \"sublabel\": \"Partially visible\", \"type\": \"decision\", \"color\": \"#f59e0b\"}, {\"id\": \"st4\", \"label\": \"Stopped\", \"sublabel\": \"Hidden\", \"type\": \"process\"}, {\"id\": \"st5\", \"label\": \"Destroyed\", \"sublabel\": \"Gone\", \"type\": \"end\"}]}, {\"nodes\": [{\"id\": \"do1\", \"label\": \"Setup UI & data\", \"sublabel\": \"setContentView(), viewModel\", \"type\": \"process\"}, {\"id\": \"do2\", \"label\": \"Start animations\", \"sublabel\": \"Camera, sensors, media\", \"type\": \"process\"}, {\"id\": \"do3\", \"label\": \"Save user data\", \"sublabel\": \"Commit DB writes, stop video\", \"type\": \"process\"}, {\"id\": \"do4\", \"label\": \"Release resources\", \"sublabel\": \"Stop heavy tasks, unbind\", \"type\": \"process\"}, {\"id\": \"do5\", \"label\": \"Final cleanup\", \"sublabel\": \"Close threads, release refs\", \"type\": \"process\"}]}]}"
+                },
+                {
+                  "id": "activity-example",
+                  "title": "MainActivity Code Example",
+                  "type": "code",
+                  "content": "```kotlin\nimport android.os.Bundle\nimport android.util.Log\nimport androidx.appcompat.app.AppCompatActivity\n\nclass MainActivity : AppCompatActivity() {\n\n    override fun onCreate(savedInstanceState: Bundle?) {\n        super.onCreate(savedInstanceState)     // Always call super first!\n        setContentView(R.layout.activity_main) // Set the UI layout\n\n        Log.d(\"Lifecycle\", \"onCreate called\")\n    }\n\n    override fun onStart() {\n        super.onStart()\n        Log.d(\"Lifecycle\", \"onStart \u2014 Activity is now visible\")\n    }\n\n    override fun onResume() {\n        super.onResume()\n        Log.d(\"Lifecycle\", \"onResume \u2014 User can now interact\")\n        // Start camera, sensors, animations here\n    }\n\n    override fun onPause() {\n        super.onPause()\n        Log.d(\"Lifecycle\", \"onPause \u2014 Save critical data!\")\n        // Save user progress, stop video playback\n    }\n\n    override fun onStop() {\n        super.onStop()\n        Log.d(\"Lifecycle\", \"onStop \u2014 Activity hidden\")\n        // Release heavy resources (audio, network connections)\n    }\n\n    override fun onDestroy() {\n        super.onDestroy()\n        Log.d(\"Lifecycle\", \"onDestroy \u2014 Cleanup everything\")\n    }\n}"
+                },
+                {
+                  "id": "mcq-activity",
+                  "title": "Quiz: Activities",
+                  "type": "mcq",
+                  "content": "{\"question\": \"Which lifecycle callback should you use to save data that you don't want to lose if the system kills your app?\", \"options\": [\"onDestroy()\", \"onStop()\", \"onPause()\", \"onStart()\"], \"correctIndex\": 2, \"explanation\": \"onPause() is the last guaranteed callback before your Activity can be killed by the system. After onPause(), Android might kill your process if resources are needed. Therefore, save any critical user data in onPause(). onDestroy() is not always called (e.g., if the system kills the process directly).\"}"
+                }
+              ],
+              "relatedLinks": [
+                {
+                  "title": "Activity Lifecycle \u2014 Android Docs",
+                  "url": "https://developer.android.com/guide/components/activities/activity-lifecycle"
+                },
+                {
+                  "title": "Understand the Activity Lifecycle",
+                  "url": "https://developer.android.com/guide/components/activities/intro-activities"
+                }
+              ]
+            },
+            {
+              "id": "intents",
+              "title": "Intents & Navigation",
+              "slug": "intents",
+              "description": "Navigate between activities and share data",
+              "headings": [
+                {
+                  "id": "what-is-intent",
+                  "title": "What is an Intent?",
+                  "level": "h2"
+                },
+                {
+                  "id": "intent-flow",
+                  "title": "Intent Navigation Flow",
+                  "level": "h2"
+                },
+                {
+                  "id": "explicit-intent",
+                  "title": "Explicit Intents",
+                  "level": "h2"
+                },
+                {
+                  "id": "implicit-intent",
+                  "title": "Implicit Intents",
+                  "level": "h2"
+                },
+                {
+                  "id": "passing-data",
+                  "title": "Passing Data Between Activities",
+                  "level": "h2"
+                },
+                {
+                  "id": "mcq-intent",
+                  "title": "Quiz",
+                  "level": "h2"
+                }
+              ],
+              "sections": [
+                {
+                  "id": "what-is-intent",
+                  "title": "What is an Intent?",
+                  "type": "definition",
+                  "content": "An Intent is a messaging object used to request an action from another app component. It's like sending a message or command within your app (or to other apps) saying \"go do this thing.\"\n\nThere are two types:\n\u2022 Explicit Intent \u2014 You specify exactly which component to start (e.g., open SettingsActivity)\n\u2022 Implicit Intent \u2014 You describe what action you want, and Android finds the best app to handle it (e.g., open a URL, share text, dial a number)"
+                },
+                {
+                  "id": "intent-flow",
+                  "title": "Intent Navigation Flow",
+                  "type": "flowchart",
+                  "content": "{\"title\": \"How Intents Work\", \"description\": \"The journey from creating an Intent to launching a component\", \"layout\": \"vertical\", \"nodes\": [{\"id\": \"app\", \"label\": \"Your App Code\", \"sublabel\": \"startActivity(intent)\", \"type\": \"start\"}, {\"id\": \"explicit\", \"label\": \"Explicit Intent?\", \"sublabel\": \"Did you specify component class?\", \"type\": \"decision\"}, {\"id\": \"direct\", \"label\": \"Direct Launch\", \"sublabel\": \"Open specified Activity immediately\", \"type\": \"highlight\"}, {\"id\": \"am\", \"label\": \"Android PackageManager\", \"sublabel\": \"Scans all installed apps for a match\", \"type\": \"process\"}, {\"id\": \"match\", \"label\": \"One Match Found?\", \"sublabel\": \"Check intent-filters in Manifest\", \"type\": \"decision\"}, {\"id\": \"chooser\", \"label\": \"Show Chooser Dialog\", \"sublabel\": \"User picks which app to use\", \"type\": \"io\"}, {\"id\": \"target\", \"label\": \"Target Activity Opens\", \"sublabel\": \"Intent data passed via Bundle\", \"type\": \"end\"}], \"edges\": [{\"from\": \"app\", \"to\": \"explicit\", \"label\": \"\"}, {\"from\": \"explicit\", \"to\": \"direct\", \"label\": \"Yes \\u2192 explicit\"}, {\"from\": \"explicit\", \"to\": \"am\", \"label\": \"No \\u2192 implicit\"}, {\"from\": \"am\", \"to\": \"match\", \"label\": \"\"}, {\"from\": \"match\", \"to\": \"target\", \"label\": \"one match\"}, {\"from\": \"match\", \"to\": \"chooser\", \"label\": \"multiple matches\"}, {\"from\": \"direct\", \"to\": \"target\", \"label\": \"\", \"style\": \"dashed\"}, {\"from\": \"chooser\", \"to\": \"target\", \"label\": \"user selects\"}]}"
+                },
+                {
+                  "id": "explicit-intent",
+                  "title": "Explicit Intents \u2014 Navigate Between Screens",
+                  "type": "code",
+                  "content": "```kotlin\n// Navigate from MainActivity to ProfileActivity\nval intent = Intent(this, ProfileActivity::class.java)\nstartActivity(intent)\n\n// Navigate and pass data\nval intent = Intent(this, DetailActivity::class.java)\nintent.putExtra(\"USER_ID\", 42)\nintent.putExtra(\"USER_NAME\", \"Alice\")\nstartActivity(intent)\n\n// In DetailActivity, retrieve the data:\nval userId = intent.getIntExtra(\"USER_ID\", -1)  // -1 = default value\nval userName = intent.getStringExtra(\"USER_NAME\") ?: \"Unknown\"\n\n// Finish and go back\nfinish()  // Closes current activity and returns to previous one"
+                },
+                {
+                  "id": "implicit-intent",
+                  "title": "Implicit Intents \u2014 Interact With Other Apps",
+                  "type": "code",
+                  "content": "```kotlin\nimport android.content.Intent\nimport android.net.Uri\n\n// Open a URL in the browser\nval browserIntent = Intent(Intent.ACTION_VIEW, Uri.parse(\"https://developer.android.com\"))\nstartActivity(browserIntent)\n\n// Share text with another app\nval shareIntent = Intent(Intent.ACTION_SEND)\nshareIntent.type = \"text/plain\"\nshareIntent.putExtra(Intent.EXTRA_TEXT, \"Check out this article!\")\nstartActivity(Intent.createChooser(shareIntent, \"Share via\"))\n\n// Dial a phone number (opens dialer, doesn't call automatically)\nval dialIntent = Intent(Intent.ACTION_DIAL, Uri.parse(\"tel:+1234567890\"))\nstartActivity(dialIntent)\n\n// Send an email\nval emailIntent = Intent(Intent.ACTION_SENDTO)\nemailIntent.data = Uri.parse(\"mailto:hello@example.com\")\nemailIntent.putExtra(Intent.EXTRA_SUBJECT, \"Hello!\")\nstartActivity(emailIntent)"
+                },
+                {
+                  "id": "passing-data",
+                  "title": "Passing Complex Data",
+                  "type": "example",
+                  "content": "For passing simple values (String, Int, Boolean), use putExtra(). For complex objects, use Parcelable:\n\n```kotlin\n// 1. Make your data class Parcelable using @Parcelize\n@Parcelize\ndata class User(\n    val id: Int,\n    val name: String,\n    val email: String\n) : Parcelable\n\n// 2. Pass it via Intent\nval user = User(id = 1, name = \"Alice\", email = \"alice@example.com\")\nval intent = Intent(this, ProfileActivity::class.java)\nintent.putExtra(\"USER_KEY\", user)\nstartActivity(intent)\n\n// 3. Retrieve it in ProfileActivity\nval user = intent.getParcelableExtra<User>(\"USER_KEY\")\n```"
+                },
+                {
+                  "id": "mcq-intent",
+                  "title": "Quiz: Intents",
+                  "type": "mcq",
+                  "content": "{\"question\": \"Which type of Intent do you use when you want Android to find the best app to open a URL?\", \"options\": [\"Explicit Intent\", \"Broadcast Intent\", \"Implicit Intent\", \"Service Intent\"], \"correctIndex\": 2, \"explanation\": \"An Implicit Intent declares an action (like ACTION_VIEW) without specifying the component. Android's system then looks at all installed apps that can handle that action and presents a chooser (or uses the default). Explicit intents are for navigating within your own app where you know the exact component.\"}"
+                }
+              ],
+              "relatedLinks": [
+                {
+                  "title": "Intents and Intent Filters",
+                  "url": "https://developer.android.com/guide/components/intents-filters"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI & Layouts",
+      "slug": "ui",
+      "subcategories": [
+        {
+          "id": "compose",
+          "title": "Jetpack Compose",
+          "slug": "compose",
+          "topics": [
+            {
+              "id": "compose-intro",
+              "title": "Introduction to Jetpack Compose",
+              "slug": "compose-intro",
+              "description": "Modern declarative UI toolkit for Android",
+              "headings": [
+                {
+                  "id": "what-is-compose",
+                  "title": "What is Jetpack Compose?",
+                  "level": "h2"
+                },
+                {
+                  "id": "composable-functions",
+                  "title": "Composable Functions",
+                  "level": "h2"
+                },
+                {
+                  "id": "state-management",
+                  "title": "State Management",
+                  "level": "h2"
+                },
+                {
+                  "id": "compose-state-flow",
+                  "title": "Compose Rendering Flow",
+                  "level": "h3"
+                },
+                {
+                  "id": "compose-example",
+                  "title": "Building a UI",
+                  "level": "h2"
+                },
+                {
+                  "id": "mcq-compose",
+                  "title": "Quiz",
+                  "level": "h2"
+                }
+              ],
+              "sections": [
+                {
+                  "id": "what-is-compose",
+                  "title": "What is Jetpack Compose?",
+                  "type": "definition",
+                  "content": "Jetpack Compose is Android's modern, fully declarative UI toolkit. Instead of creating XML layouts and then manipulating them from code, Compose lets you describe your UI in Kotlin \u2014 your functions describe what the UI should look like for a given state, and Compose renders it.\n\nIn simple terms: With XML, you write the layout in one file, then write Kotlin code to find and update each element. With Compose, you write UI directly in Kotlin and it automatically updates when your data changes \u2014 much less code, much faster development."
+                },
+                {
+                  "id": "composable-functions",
+                  "title": "Composable Functions",
+                  "type": "code",
+                  "content": "```kotlin\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.tooling.preview.Preview\n\n// A composable function \u2014 the basic building block of Compose UI\n@Composable\nfun Greeting(name: String) {\n    Text(\n        text = \"Hello, $name!\",\n        style = MaterialTheme.typography.headlineMedium\n    )\n}\n\n// A more complex composable\n@Composable\nfun UserCard(name: String, role: String) {\n    Card(\n        modifier = Modifier.fillMaxWidth().padding(16.dp)\n    ) {\n        Column(modifier = Modifier.padding(16.dp)) {\n            Text(text = name, style = MaterialTheme.typography.titleLarge)\n            Spacer(modifier = Modifier.height(4.dp))\n            Text(text = role, style = MaterialTheme.typography.bodyMedium)\n        }\n    }\n}\n\n// Preview \u2014 see your UI in Android Studio without running the app\n@Preview(showBackground = true)\n@Composable\nfun UserCardPreview() {\n    MaterialTheme {\n        UserCard(name = \"Alice Smith\", role = \"Senior Android Developer\")\n    }\n}"
+                },
+                {
+                  "id": "state-management",
+                  "title": "State Management in Compose",
+                  "type": "code",
+                  "content": "```kotlin\n@Composable\nfun Counter() {\n    // remember keeps the value across recompositions\n    // mutableStateOf tells Compose to re-draw when the value changes\n    var count by remember { mutableStateOf(0) }\n\n    Column(\n        horizontalAlignment = Alignment.CenterHorizontally,\n        modifier = Modifier.padding(16.dp)\n    ) {\n        Text(\n            text = \"Count: $count\",\n            style = MaterialTheme.typography.displaySmall\n        )\n        Spacer(modifier = Modifier.height(16.dp))\n        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {\n            Button(onClick = { count-- }) { Text(\"-\") }\n            Button(onClick = { count++ }) { Text(\"+\") }\n        }\n    }\n}\n// When the user taps +, count changes \u2192 Compose re-runs Counter() \u2192 UI updates automatically"
+                },
+                {
+                  "id": "compose-state-flow",
+                  "title": "Compose State & Recomposition Flow",
+                  "type": "flowchart",
+                  "content": "{\"title\": \"How Jetpack Compose Renders UI\", \"description\": \"The lifecycle of state changes and recomposition in Compose\", \"layout\": \"vertical\", \"nodes\": [{\"id\": \"state\", \"label\": \"State Changes\", \"sublabel\": \"mutableStateOf / ViewModel\", \"type\": \"start\"}, {\"id\": \"compose\", \"label\": \"Compose Detects Change\", \"sublabel\": \"Snapshot system tracks state reads\", \"type\": \"process\"}, {\"id\": \"recomp\", \"label\": \"Recomposition Scheduled\", \"sublabel\": \"Only affected composables re-run\", \"type\": \"highlight\"}, {\"id\": \"diff\", \"label\": \"Smart Diffing\", \"sublabel\": \"Unchanged parts are skipped\", \"type\": \"process\"}, {\"id\": \"layout\", \"label\": \"Measure & Layout\", \"sublabel\": \"Calculate sizes and positions\", \"type\": \"process\"}, {\"id\": \"draw\", \"label\": \"Draw to Canvas\", \"sublabel\": \"Pixels rendered to screen\", \"type\": \"highlight\"}, {\"id\": \"user\", \"label\": \"User Sees Updated UI\", \"sublabel\": \"60-120fps smooth updates\", \"type\": \"end\"}], \"edges\": [{\"from\": \"state\", \"to\": \"compose\", \"label\": \"\"}, {\"from\": \"compose\", \"to\": \"recomp\", \"label\": \"state read detected\"}, {\"from\": \"recomp\", \"to\": \"diff\", \"label\": \"\"}, {\"from\": \"diff\", \"to\": \"layout\", \"label\": \"changes found\"}, {\"from\": \"layout\", \"to\": \"draw\", \"label\": \"\"}, {\"from\": \"draw\", \"to\": \"user\", \"label\": \"\"}]}"
+                },
+                {
+                  "id": "compose-example",
+                  "title": "Building a Login Screen",
+                  "type": "code",
+                  "content": "```kotlin\n@Composable\nfun LoginScreen(onLogin: (String, String) -> Unit) {\n    var email by remember { mutableStateOf(\"\") }\n    var password by remember { mutableStateOf(\"\") }\n    var isPasswordVisible by remember { mutableStateOf(false) }\n\n    Column(\n        modifier = Modifier\n            .fillMaxSize()\n            .padding(24.dp),\n        verticalArrangement = Arrangement.Center,\n        horizontalAlignment = Alignment.CenterHorizontally\n    ) {\n        Text(\n            text = \"Welcome Back\",\n            style = MaterialTheme.typography.headlineLarge,\n            color = MaterialTheme.colorScheme.primary\n        )\n        Spacer(Modifier.height(32.dp))\n\n        OutlinedTextField(\n            value = email,\n            onValueChange = { email = it },\n            label = { Text(\"Email\") },\n            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),\n            modifier = Modifier.fillMaxWidth()\n        )\n        Spacer(Modifier.height(16.dp))\n\n        OutlinedTextField(\n            value = password,\n            onValueChange = { password = it },\n            label = { Text(\"Password\") },\n            visualTransformation = if (isPasswordVisible) VisualTransformation.None else PasswordVisualTransformation(),\n            modifier = Modifier.fillMaxWidth()\n        )\n        Spacer(Modifier.height(24.dp))\n\n        Button(\n            onClick = { onLogin(email, password) },\n            modifier = Modifier.fillMaxWidth().height(52.dp)\n        ) {\n            Text(\"Log In\", style = MaterialTheme.typography.titleMedium)\n        }\n    }\n}"
+                },
+                {
+                  "id": "mcq-compose",
+                  "title": "Quiz: Jetpack Compose",
+                  "type": "mcq",
+                  "content": "{\"question\": \"What annotation is required on a function to make it a Jetpack Compose UI component?\", \"options\": [\"@Component\", \"@Composable\", \"@UI\", \"@ComposeView\"], \"correctIndex\": 1, \"explanation\": \"@Composable is the annotation that marks a function as a Compose UI building block. When you annotate a function with @Composable, the Compose compiler can call it during recomposition, inject state, and track its dependencies. Without this annotation, you cannot call other composable functions from it.\"}"
+                }
+              ],
+              "relatedLinks": [
+                {
+                  "title": "Jetpack Compose \u2014 Android Docs",
+                  "url": "https://developer.android.com/compose"
+                },
+                {
+                  "title": "Compose Tutorial",
+                  "url": "https://developer.android.com/compose/tutorial"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
